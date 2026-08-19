@@ -1,0 +1,84 @@
+/**
+ * pedidos.css
+ * ------------------------------------------------------------
+ * Styles for pages/pedidos.html ("Meus Pedidos").
+ *
+ * This page did not exist in the previous iteration; it was
+ * added because the new header navigation includes a "Meus
+ * Pedidos" link. Since there is no backend yet, it renders a
+ * mocked order history (see js/pedidos.js) with a clear TODO
+ * for the future Python API.
+ * ------------------------------------------------------------
+ */
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.order-card {
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.order-id {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--text-lo);
+}
+.order-summary {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 15px;
+  margin-top: 4px;
+}
+.order-meta {
+  color: var(--text-md);
+  font-size: 12.5px;
+  margin-top: 4px;
+}
+.order-status {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+.order-status.entregue {
+  color: var(--green);
+  background: rgba(47, 230, 164, 0.1);
+  border: 1px solid rgba(47, 230, 164, 0.3);
+}
+.order-status.preparo {
+  color: var(--orange);
+  background: rgba(255, 106, 26, 0.1);
+  border: 1px solid rgba(255, 106, 26, 0.3);
+}
+.order-price {
+  font-family: var(--sans);
+  font-weight: 700;
+  color: var(--text-hi);
+}
+
+.orders-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-md);
+}
+.orders-empty .eyebrow {
+  justify-content: center;
+  display: flex;
+}
+.orders-empty h3 {
+  margin: 14px 0 8px;
+  font-family: var(--sans);
+  font-size: 20px;
+}

@@ -1,0 +1,35 @@
+/**
+ * responsive.css
+ * ------------------------------------------------------------
+ * All breakpoints for the whole project, centralized here.
+ * Imported LAST by main.css so these rules win the cascade over
+ * the desktop-first base styles.
+ *
+ * Breakpoints preserved from the previous iteration:
+ *   980px -> tablet / small laptop
+ *   680px -> mobile
+ * ------------------------------------------------------------
+ */
+@media (max-width: 980px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero { min-height: auto; }
+  .hero-order-card { margin: 32px 0 0; }
+  .hero-stats { gap: 28px; }
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+  .about { grid-template-columns: 1fr; }
+  .about-features { grid-template-columns: 1fr 1fr; }
+  .location-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 680px) {
+  .nav-links { display: none; }
+  .burger-menu { display: flex; }
+  .wrap { padding: 0 20px; }
+  .section { padding: 64px 0; }
+  .product-grid { grid-template-columns: 1fr; }
+  .about-features { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  .menu-tabs { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 6px; }
+  .order-card { flex-direction: column; align-items: flex-start; }
+}

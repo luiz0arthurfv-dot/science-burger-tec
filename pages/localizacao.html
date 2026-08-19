@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Localização — ScienceBurg Tech</title>
+<meta name="description" content="Encontre o ScienceBurg Tech: endereço, contato e horário de funcionamento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="../index.html" class="logo">
+      <span class="logo-mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg></span>
+      <span><span class="science">Science</span><span class="burg">Burg</span><span class="tech">Tech</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="cardapio.html">Cardápio</a>
+      <a href="sobre.html">Sobre Nós</a>
+      <a href="localizacao.html">Localização</a>
+      <a href="pedidos.html">Meus Pedidos</a>
+    </nav>
+    <div class="nav-right">
+      <button type="button" class="cart-btn" id="cartOpen" aria-label="Abrir carrinho" aria-expanded="false" aria-controls="cartDrawer">
+        <span aria-hidden="true">🛒</span> Carrinho <span class="cart-badge" aria-live="polite">0</span>
+      </button>
+      <button type="button" class="burger-menu" id="burgerMenuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinksMobile">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="nav-links-mobile" id="navLinksMobile" aria-label="Navegação mobile">
+    <a href="cardapio.html">Cardápio</a>
+    <a href="sobre.html">Sobre Nós</a>
+    <a href="localizacao.html">Localização</a>
+    <a href="pedidos.html">Meus Pedidos</a>
+  </nav>
+</header>
+
+<main>
+  <section class="section" id="localizacao" style="border-top:none;">
+    <div class="wrap">
+      <div class="section-head reveal in">
+        <span class="eyebrow">// location.config.json</span>
+        <h2>Nos <span class="accent">encontre</span></h2>
+      </div>
+
+      <div class="location-grid">
+        <!-- Map placeholder: a real map/embed is a future enhancement,
+             not part of this front-end. -->
+        <div class="map-placeholder reveal in">
+          <div class="map-pin">
+            <div class="map-pin-circle" aria-hidden="true">📍</div>
+            <h4>Silicon Valley, RJ</h4>
+            <span>Rua Algoritmo, 404</span>
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-outline-green">Abrir no maps →</a>
+          </div>
+        </div>
+
+        <div class="location-info-list reveal in">
+          <div class="location-info-card">
+            <div class="location-info-ico" aria-hidden="true">📍</div>
+            <div>
+              <h5>Endereço</h5>
+              <p>Rua Algoritmo, 404<br>Bairro Silicon Valley<br>Rio de Janeiro — RJ<br>CEP: 20.040-404</p>
+            </div>
+          </div>
+          <div class="location-info-card">
+            <div class="location-info-ico" aria-hidden="true">📞</div>
+            <div>
+              <h5>Contato</h5>
+              <p>(21) 99999-4040<br>WhatsApp disponível<br>contato@scienceburg.tech</p>
+            </div>
+          </div>
+          <div class="location-info-card">
+            <div class="location-info-ico" aria-hidden="true">🕒</div>
+            <div>
+              <h5>Horário</h5>
+              <p>Seg a Sáb: 18h às 23h<br>Domingo: 18h às 22h<br>Delivery: todos os dias</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="logo footer-logo">
+          <span class="logo-mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg></span>
+          <span><span class="science">Science</span><span class="burg">Burg</span><span class="tech">Tech</span></span>
+        </div>
+        <p>A hamburgueria onde cada pedido é um deploy de sabor. Código aberto para o seu apetite desde 2024.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram">📷</a><a href="#" aria-label="Facebook">📘</a><a href="#" aria-label="Twitter/X">🐦</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h6>Navegação</h6>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="sobre.html">Sobre Nós</a>
+        <a href="localizacao.html">Localização</a>
+        <a href="pedidos.html">Meus Pedidos</a>
+      </div>
+      <div class="footer-col">
+        <h6>Formas de Pagamento</h6>
+        <ul class="payment-list">
+          <li><span class="ico" aria-hidden="true">💳</span> Cartão de Crédito / Débito</li>
+          <li><span class="ico" aria-hidden="true">📱</span> PIX — Pagamento instantâneo</li>
+          <li><span class="ico" aria-hidden="true">💵</span> Dinheiro</li>
+        </ul>
+        <div class="term-box">
+          <div class="term-box-body">
+            <div>$ pagamento --status=ok</div>
+            <div><span class="ok">✓</span> Transações criptografadas</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Science Burg Tech. Todos os direitos reservados.</span>
+      <span><span class="exit">exit(0);</span> // obrigado pela visita</span>
+    </div>
+  </div>
+</footer>
+
+<div class="cart-backdrop" id="cartBackdrop"></div>
+<div class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Carrinho de compras">
+  <div class="cart-head">
+    <strong>Seu carrinho</strong>
+    <button type="button" class="cart-close-btn" id="cartClose" aria-label="Fechar carrinho">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty" id="cartEmpty">Seu carrinho está vazio.</p>
+  </div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><span id="cartTotal">R$ 0,00</span></div>
+    <button type="button" class="btn btn-primary btn-full" id="cartCheckout">Finalizar pedido →</button>
+  </div>
+</div>
+
+<script src="../js/navigation.js" defer></script>
+<script src="../js/cart.js" defer></script>
+<script src="../js/animations.js" defer></script>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+/**
+ * components.css
+ * ------------------------------------------------------------
+ * Reusable, page-agnostic UI components: typography utilities,
+ * buttons, tags/badges, section headers and the reveal-on-scroll
+ * animation. Anything used on more than one page belongs here.
+ * ------------------------------------------------------------
+ */
+
+/* -------- typography / section utilities -------- */
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  letter-spacing: .04em;
+  color: var(--green);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.eyebrow::before {
+  content: "//";
+  color: var(--text-lo);
+}
+
+.status-pill {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--green);
+  border: 1px solid rgba(47, 230, 164, 0.3);
+  background: rgba(47, 230, 164, 0.08);
+  padding: 7px 16px;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.status-pill .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 8px var(--green);
+}
+
+h1, h2, h3 {
+  font-family: var(--sans);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text-hi);
+}
+
+.section {
+  padding: 100px 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+.section-head {
+  max-width: 640px;
+  margin: 0 auto 52px;
+  text-align: center;
+}
+.section-head h2 {
+  font-size: clamp(28px, 3.6vw, 42px);
+  margin-top: 12px;
+}
+.section-head h2 .accent { color: var(--orange); }
+.section-head p {
+  color: var(--text-md);
+  margin-top: 14px;
+  font-size: 15.5px;
+}
+
+/* -------- buttons -------- */
+.btn {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 14px 26px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease, border-color .15s ease;
+  white-space: nowrap;
+}
+.btn:active {
+  transform: translateY(1px) scale(.99);
+}
+.btn-primary {
+  background: var(--orange);
+  color: #180800;
+}
+.btn-primary:hover {
+  box-shadow: 0 0 24px rgba(255, 106, 26, 0.45);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--text-hi);
+  border-color: var(--line);
+}
+.btn-ghost:hover {
+  border-color: var(--text-hi);
+}
+.btn-outline-green {
+  background: transparent;
+  color: var(--green);
+  border-color: rgba(47, 230, 164, 0.35);
+  font-family: var(--mono);
+  font-size: 12.5px;
+  letter-spacing: .04em;
+}
+.btn-outline-green:hover {
+  border-color: var(--green);
+  background: rgba(47, 230, 164, 0.08);
+}
+.btn-sm {
+  padding: 10px 18px;
+  font-size: 13px;
+}
+.btn-full {
+  width: 100%;
+  justify-content: center;
+}
+.btn[disabled] {
+  opacity: .4;
+  cursor: not-allowed;
+}
+.btn-primary:focus-visible,
+.btn-ghost:focus-visible,
+.btn-outline-green:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+/* -------- tags / chips -------- */
+.tag {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--text-md);
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+  padding: 6px 11px;
+  border-radius: var(--radius-sm);
+}
+.tag.tag-green {
+  color: var(--green);
+  border-color: rgba(47, 230, 164, 0.3);
+}
+
+/* -------- generic stat / feature blocks -------- */
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.stat strong {
+  font-family: var(--sans);
+  font-size: 22px;
+  color: var(--orange);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.stat span {
+  font-size: 12.5px;
+  color: var(--text-md);
+}
+
+.feature-card {
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+}
+.feature-ico {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--orange);
+  margin-bottom: 14px;
+  font-size: 17px;
+}
+.feature-card h5 {
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.feature-card p {
+  color: var(--text-md);
+  font-size: 13px;
+}
+
+/* -------- reveal-on-scroll animation -------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transition: none; opacity: 1; transform: none; }
+}
+
+/* -------- terminal-style decorative box (reused in hero/sobre/footer) -------- */
+.term-box {
+  background: rgba(10, 11, 15, 0.9);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  font-family: var(--mono);
+  font-size: 12.5px;
+  overflow: hidden;
+  backdrop-filter: blur(6px);
+}
+.term-box-bar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 14px;
+  background: var(--bg-2);
+  border-bottom: 1px solid var(--line-soft);
+}
+.term-dot { width: 9px; height: 9px; border-radius: 50%; }
+.term-dot.r { background: #FF5F57; }
+.term-dot.y { background: #FEBC2E; }
+.term-dot.g { background: #28C840; }
+.term-box-file { margin-left: 6px; color: var(--text-lo); }
+.term-box-body { padding: 14px 16px 16px; color: var(--text-md); line-height: 1.75; }
+.term-box-body .ok { color: var(--green); }
+.term-box-body .arrow { color: var(--orange); }

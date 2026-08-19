@@ -1,0 +1,48 @@
+/**
+ * variables.css
+ * ------------------------------------------------------------
+ * Design tokens (Design System) of ScienceBurg Tech — v2 visual
+ * identity (redesign based on the new Figma Make reference:
+ * darker background, orange as primary accent, mint-green as
+ * secondary accent, product photo cards).
+ *
+ * Single source of truth for colors, fonts, radii and layout
+ * limits used throughout the whole project.
+ * ------------------------------------------------------------
+ */
+:root {
+  /* Backgrounds (near-black/tech theme) */
+  --bg-0: #0A0B0F;
+  --bg-1: #12141C;
+  --bg-2: #181B26;
+  --bg-3: #20232F;
+
+  /* Borders / dividers */
+  --line: rgba(255, 255, 255, 0.09);
+  --line-soft: rgba(255, 255, 255, 0.06);
+
+  /* Text */
+  --text-hi: #F5F6FA;
+  --text-md: #9CA3B8;
+  --text-lo: #656B7E;
+
+  /* Brand / accent colors */
+  --orange: #FF6A1A;
+  --orange-dim: #B3490F;
+  --green: #2FE6A4;
+  --green-dim: #178F63;
+  --cyan: #5AD1E6;
+  --red: #FF5C5C;
+
+  /* Typography */
+  --mono: 'JetBrains Mono', monospace;
+  --sans: 'Space Grotesk', sans-serif;
+  --body: 'Inter', sans-serif;
+
+  /* Radii */
+  --radius: 14px;
+  --radius-sm: 8px;
+
+  /* Layout */
+  --maxw: 1280px;
+}

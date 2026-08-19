@@ -1,0 +1,109 @@
+/**
+ * localizacao.css
+ * ------------------------------------------------------------
+ * Styles for pages/localizacao.html: map placeholder and the
+ * address / contact / hours info cards.
+ *
+ * Note: this page replaces the earlier "contato.html" concept —
+ * the new design shows location info only, with no contact form.
+ * ------------------------------------------------------------
+ */
+.location-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* Map placeholder — a real embed/map integration is a future
+   enhancement, not part of this front-end. */
+.map-placeholder {
+  aspect-ratio: 16 / 10.5;
+  border-radius: var(--radius);
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.map-placeholder::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(var(--line-soft) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line-soft) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+.map-pin {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.map-pin-circle {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  border: 2px solid var(--orange);
+  background: rgba(255, 106, 26, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--orange);
+  font-size: 24px;
+}
+.map-pin h4 {
+  font-family: var(--sans);
+  font-size: 18px;
+  font-weight: 700;
+}
+.map-pin span {
+  color: var(--text-md);
+  font-family: var(--mono);
+  font-size: 12.5px;
+}
+
+.location-info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.location-info-card {
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.location-info-ico {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--orange);
+  font-size: 15px;
+}
+.location-info-card h5 {
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.location-info-card p {
+  color: var(--text-md);
+  font-size: 13.5px;
+  line-height: 1.7;
+}
